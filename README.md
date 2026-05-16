@@ -1,5 +1,7 @@
 # AI 项目趋势追踪系统
 
+**[English](README_EN.md)** | **中文**
+
 自动扫描 GitHub 上的 AI 相关项目，按 star 增长率排名，用 LLM 分析项目功能和用法，生成可交互的 HTML 报告。
 
 ## 功能
@@ -129,7 +131,7 @@ github-ai-tracker/
 
 ## 设计文档
 
-详见 [docs/](docs/) 目录：
+详见 [docs/](docs/) 目录（中文）：
 
 - [痛点与方案概述](docs/01-痛点与方案概述.md)
 - [架构设计](docs/02-架构设计.md)
