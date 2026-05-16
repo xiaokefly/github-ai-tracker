@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# 数据库和输出
+data/
+output/
+
+# 测试目录（含临时密钥）
+test_llm/
+
+# 环境变量文件
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

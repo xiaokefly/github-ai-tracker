@@ -1,0 +1,40 @@
+github:
+  topics:
+    # 基础 AI 领域
+    - "artificial-intelligence"
+    - "machine-learning"
+    - "deep-learning"
+    - "llm"
+    - "large-language-model"
+    - "generative-ai"
+    # 热门细分方向
+    - "ai-agents"
+    - "rag"
+    - "mcp"
+    - "deepseek"
+    - "ai-coding"
+    - "agent-framework"
+    - "multimodal"
+    - "open-source-llm"
+  min_stars: 100
+  per_page: 100
+
+analysis:
+  max_analyze: 15
+  reanalyze_days: 7
+  readme_max_chars: 4000
+  model: "mimo-v2.5-pro"
+
+output:
+  dir: "output"
+  repos_subdir: "repos"
+  format: "html"
+
+database:
+  path: "data/tracker.db"
+
+# 时间筛选：只分析指定时间范围内创建的仓库
+# 留空则不限制，可过滤掉长期积累的经典项目，聚焦新兴热门项目
+time_filter:
+  start_date: "2024-01-01"   # 只看 2024 年后创建的项目
+  end_date: ""                # 不限制截止时间
